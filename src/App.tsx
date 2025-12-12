@@ -41,15 +41,15 @@ function App() {
 
   if (isSubmitted) {
     return (
-      <div className="min-h-screen flex items-center justify-center px-6 py-16" style={{ background: 'linear-gradient(135deg, #78D5E8 0%, #4EC5E0 50%, #B0E8F5 100%)' }}>
-        <CardShell className="w-full max-w-5xl min-h-[640px] justify-center text-center">
+      <div className="min-h-screen flex items-center justify-center px-6 py-16 bg-white">
+        <div className="w-full max-w-5xl min-h-[640px] flex flex-col items-center justify-center text-center">
           <ResultActions variant="top" onRestart={handleRestart} />
           <div className="mt-6 flex flex-col items-center gap-6">
             <ScoreHeader />
             <ScoreCounter target={targetScore ?? score} />
             <ResultActions variant="bottom" onRestart={handleRestart} />
           </div>
-        </CardShell>
+        </div>
       </div>
     )
   }

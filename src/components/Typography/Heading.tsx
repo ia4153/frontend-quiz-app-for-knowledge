@@ -8,7 +8,7 @@ type HeadingProps = PropsWithChildren<{
 const Heading = ({ children, className }: HeadingProps) => (
   <h1
     className={clsx(
-      'text-[90px] leading-[24px] italic font-normal text-teal-deep text-center',
+      'text-[60px] leading-[24px] italic font-normal text-teal-deep text-center',
       className,
     )}
     style={{

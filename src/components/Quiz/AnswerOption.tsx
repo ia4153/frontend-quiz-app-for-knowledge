@@ -13,15 +13,10 @@ const AnswerOption = ({
   onSelect,
   index,
 }: AnswerOptionProps) => {
-  // 2nd option (index 1) should match question box color (bg-panel), others transparent with border
-  const isSecondOption = index === 1
-  
-  // Base background: 2nd option = light blue (panel), 1st & 3rd = transparent with border
-  const baseBgColor = isSecondOption ? 'bg-panel' : 'bg-transparent'
-  const borderClass = isSecondOption ? '' : 'border border-teal-deep/20'
-  
-  // When selected: all become light blue
-  const selectedBgColor = 'bg-panel'
+  // Answer boxes should have border but transparent background
+  // When selected, use light blue background
+  const baseBgColor = 'bg-transparent border border-teal-deep/20'
+  const selectedBgColor = 'bg-panel border-transparent'
   
   return (
     <button
@@ -30,9 +25,8 @@ const AnswerOption = ({
       className={clsx(
         'w-full rounded-xl px-6 py-4 text-center text-[15px] font-semibold text-teal-deep transition-all duration-200',
         selected ? selectedBgColor : baseBgColor,
-        !selected && borderClass,
-        'hover:bg-panel/70',
-        selected && 'shadow-sm scale-[1.01] border-transparent',
+        'hover:bg-panel/50',
+        selected && 'shadow-sm',
         'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-deep/60',
       )}
     >

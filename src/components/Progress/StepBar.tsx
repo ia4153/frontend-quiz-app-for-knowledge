@@ -14,7 +14,7 @@ const StepBar = ({ count, activeIndex }: StepBarProps) => {
           <div
             key={idx}
             className={clsx(
-              'h-[7px] w-20 rounded-full bg-bar-track/30 overflow-hidden',
+              'h-[7px] w-32 rounded-full bg-bar-track/30 overflow-hidden',
               isActive && 'shadow-inner',
             )}
             aria-hidden

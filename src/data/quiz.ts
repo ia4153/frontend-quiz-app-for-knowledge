@@ -41,15 +41,5 @@ export const questions: Question[] = [
     ],
     correctOptionId: 'o11',
   },
-  {
-    id: 'q5',
-    prompt: 'Pick the odd one out.',
-    options: [
-      { id: 'o13', label: 'Apple' },
-      { id: 'o14', label: 'Orange' },
-      { id: 'o15', label: 'Laptop' },
-    ],
-    correctOptionId: 'o15',
-  },
 ]
 
