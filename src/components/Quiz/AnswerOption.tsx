@@ -21,6 +21,7 @@ const AnswerOption = ({
   return (
     <button
       type="button"
+      data-index={index}
       onClick={onSelect}
       className={clsx(
         'w-full rounded-xl px-6 py-4 text-center text-[15px] font-semibold text-teal-deep transition-all duration-200',
